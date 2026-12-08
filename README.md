@@ -1,4 +1,3 @@
-Welcome to the ASM project LetJustSayManagement
 
 I****** This is tested on Ubuntu 24.04*******
 
