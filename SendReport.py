@@ -1,6 +1,6 @@
 import requests
 import json
-url = "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+url = "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
 
 def SendReport(filename):
   with open(filename,"rb") as f:
